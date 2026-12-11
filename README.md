@@ -1,11 +1,20 @@
-# Hey there, I'm @mosrvs2025
+# Hi, I'm Maurice Moe 👋
 
-I'm Moe, a passionate dreamer and experience engineer based in Salt Lake City, Utah. I thrive on automating workflows, innovating with no-code solutions, and harnessing the power of Artificial Intelligence.
+Fraud prevention specialist (9+ years at Galileo Financial Technologies) turned AI and software builder, based in Southern California (Greater LA / Long Beach area).
 
-- 👋 **Hi, I’m** @mosrvs2025
-- 👀 **I’m interested in**: Automation, prompt engineering, AI integrations, and building scalable no-code tools.
-- 🌱 **I’m currently learning**: Advanced AI workflows, innovative automation strategies, and creative integrations with platforms like Zapier, Tasker, and DigitalOcean.
-- 💞️ **I’m looking to collaborate on**: Projects that bridge the gap between code and no-code solutions, fostering smarter workflows and transformative digital experiences.
-- 📫 **How to reach me**: [Connect with me on LinkedIn](#) or drop me a message on [Telegram](#). I'm always open to exciting conversations!
-- 😄 **Pronouns**: He/Him
-- ⚡ **Fun fact**: I once transformed a complex fintech challenge into a simple, automated solution using only a few lines of code and a bit of creativity.
+I investigate fraud for a living, and I build the tools that make work run itself.
+
+## What I build
+- **Pipeline CRM**: estimates, invoices, and payments app for Don Howard Construction (in production use)
+- **Ultron**: Discord bot + Next.js dashboard for community and build ops → https://ultron.mosrvs.com
+- **Aetheris**: interactive astrology / numerology / tarot web app → https://aetheris.mosrvs.com
+- **Ultimate+**: offline-first Android toolkit
+
+## Stack & tools
+AI coding tools · Git/GitHub · Vercel · Next.js/TypeScript · basic Python & SQL · multi-agent AI workflows (MCP connectors, scheduled routines, human approvals)
+
+## Background
+- 9+ years Fraud Prevention Specialist at Galileo Financial Technologies: investigations, SAR prep, AML/BSA support, 80+ contacts/day
+- Bilingual English / Spanish
+
+🌐 Portfolio: https://mauricegarcia.com · 💼 LinkedIn: https://www.linkedin.com/in/maurice-garcia-099736146/ · 𝕏 https://x.com/itstherealmoe
